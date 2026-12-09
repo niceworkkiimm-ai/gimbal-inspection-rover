@@ -1,0 +1,102 @@
+diff --git a/project/Hardware/CarMotor.c b/project/Hardware/CarMotor.c
+--- a/project/Hardware/CarMotor.c
++++ b/project/Hardware/CarMotor.c
+@@ -205,7 +205,8 @@ void CarMotor_Service(WirelessControlMode_t mode,const WirelessControlData_t *da
+     }
+     WheelSpeed_Step(&wheel_speed,encoder.milliseconds,encoder.count,demand,
+                     return_active?WHEEL_PI_RETURN:closed_loop,allowed);
+-    for(i=0;i<4;i++)output[i]=closed_loop?wheel_speed.output[i]:demand[i];
++    /* Temporary diagnostics image: exercise motor logic with zero physical PWM. */
++    for(i=0;i<4;i++)output[i]=0;
+ 
+     __disable_irq();
+     /* TIM7 may have stopped outputs during the calculation. Never re-enable
+@@ -237,6 +238,12 @@ uint8_t CarMotor_GetHoldReason(void)
+     return car.hold_reason;
+ }
+ 
++uint8_t CarMotor_GetNeutralProgress(uint32_t *elapsed_ms)
++{
++    *elapsed_ms = car.neutral_count ? motor_ms - car.neutral_since : 0U;
++    return car.neutral_count;
++}
++
+ void CarMotor_GetDiagnostics(uint32_t *uart_faults,uint32_t *service_gap_ms)
+ {
+     *uart_faults=uart_rx_faults;
+diff --git a/project/Hardware/CarMotor.h b/project/Hardware/CarMotor.h
+--- a/project/Hardware/CarMotor.h
++++ b/project/Hardware/CarMotor.h
+@@ -10,6 +10,7 @@ void CarMotor_GetStatus(uint8_t *state,int16_t pwm[4]);
+ void CarMotor_GetDiagnostics(uint32_t *uart_faults,uint32_t *service_gap_ms);
+ void CarMotor_GetWheelSpeed(WheelSpeedFrame *frame,uint32_t sequence);
+ uint8_t CarMotor_GetHoldReason(void);
++uint8_t CarMotor_GetNeutralProgress(uint32_t *elapsed_ms);
+ void CarMotor_EmergencyStop(void);
+ void CarMotor_ReturnReceive(const char *line,uint16_t length);
+ int CarMotor_ReturnStatus(char *line,uint16_t capacity);
+diff --git a/project/User/main.c b/project/User/main.c
+--- a/project/User/main.c
++++ b/project/User/main.c
+@@ -463,8 +463,9 @@
+ #include "RouteLog.h"
+ #include "WS2812.h"
+ #include <math.h>
++#include <stdio.h>
+ 
+-#define FIRMWARE_VERSION "V8.31"
++#define FIRMWARE_VERSION "V8.31D"
+ 
+ /* ========== HC-SR04 ========== */
+ #define TRIG_H()  GPIO_SetBits(GPIOC, GPIO_Pin_0)
+@@ -1319,21 +1320,40 @@ int main(void)
+                 TFT_DrawString(64, 64, "----", TFT_DARK_GRAY, TFT_BLACK);
+             }
+ 
+-            if (distance_valid)
++            if (control_mode == WIRELESS_MODE_CAR)
+             {
+-                TFT_DrawUnsigned3(64, 88, (uint32_t)distance,
+-                                  TFT_GREEN, TFT_BLACK);
+-                TFT_DrawString(88, 88, "CM", TFT_GREEN, TFT_BLACK);
++                char diagnostic[16];
++                uint32_t neutral_ms;
++                unsigned neutral_count = CarMotor_GetNeutralProgress(&neutral_ms);
++                const unsigned buttons = pose_live ? wireless_data.buttons : 0U;
++                (void)snprintf(diagnostic, sizeof(diagnostic), "D6:%c D7:%c      ",
++                    pose_live ? ((buttons & 1U) ? '1' : '0') : '-',
++                    pose_live ? ((buttons & 2U) ? '1' : '0') : '-');
++                TFT_DrawString(8, 88, diagnostic, TFT_CYAN, TFT_BLACK);
++                (void)snprintf(diagnostic, sizeof(diagnostic), "N:%03u MS:%03u   ",
++                    neutral_count, (unsigned)(neutral_ms < 999U ? neutral_ms : 999U));
++                TFT_DrawString(8, 112, diagnostic, TFT_CYAN, TFT_BLACK);
+             }
+             else
+             {
+-                TFT_DrawString(64, 88, "--- CM", TFT_DARK_GRAY, TFT_BLACK);
+-            }
++                TFT_DrawString(8, 88, "DIST :", TFT_LIGHT_GRAY, TFT_BLACK);
++                TFT_DrawString(8, 112, "LINK :", TFT_LIGHT_GRAY, TFT_BLACK);
++                if (distance_valid)
++                {
++                    TFT_DrawUnsigned3(64, 88, (uint32_t)distance,
++                                      TFT_GREEN, TFT_BLACK);
++                    TFT_DrawString(88, 88, "CM", TFT_GREEN, TFT_BLACK);
++                }
++                else
++                {
++                    TFT_DrawString(64, 88, "--- CM", TFT_DARK_GRAY, TFT_BLACK);
++                }
+ 
+-            if (control_mode == WIRELESS_MODE_CAR ? pose_live : link_was_ok)
+-                TFT_DrawString(64, 112, "OK  ", TFT_GREEN, TFT_BLACK);
+-            else
+-                TFT_DrawString(64, 112, "LOST", TFT_RED, TFT_BLACK);
++                if (link_was_ok)
++                    TFT_DrawString(64, 112, "OK  ", TFT_GREEN, TFT_BLACK);
++                else
++                    TFT_DrawString(64, 112, "LOST", TFT_RED, TFT_BLACK);
++            }
+         }
+ 
+         /* Low-priority read-only replay never waits for UART or the browser. */

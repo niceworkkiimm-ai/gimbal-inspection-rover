@@ -13,3 +13,9 @@
 project/** -text
 project/rover-model-data.js -diff
 *.png binary
+
+# Preserve measured exports, fabrication files, and patch context byte-for-byte.
+assets/hardware/pcb/** -text -whitespace
+data/routes/** -text
+data/scan-fixtures/** -text
+diagnostics/v831d/*.patch -text -whitespace

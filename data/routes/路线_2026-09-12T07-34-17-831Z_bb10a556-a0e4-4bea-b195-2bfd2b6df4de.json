@@ -1,0 +1,40 @@
+{
+  "format": "gimbal-route",
+  "version": 1,
+  "savedAt": 1789198457830,
+  "route": {
+    "x": 0,
+    "y": 0,
+    "heading": 0,
+    "distance": 0,
+    "elapsed": 480,
+    "originTime": 1789198456211,
+    "session": "2771510061-1",
+    "gaps": 0,
+    "restarts": 0,
+    "decimations": 0,
+    "points": [
+      {
+        "x": 0,
+        "y": 0,
+        "heading": 0,
+        "time": 0,
+        "distance": 0,
+        "gap": true
+      }
+    ],
+    "config": {
+      "diameter": 97,
+      "cpr": 374,
+      "track": 202,
+      "wheelbase": 210,
+      "confirmed": true,
+      "signs": [
+        1,
+        -1,
+        1,
+        -1
+      ]
+    }
+  }
+}

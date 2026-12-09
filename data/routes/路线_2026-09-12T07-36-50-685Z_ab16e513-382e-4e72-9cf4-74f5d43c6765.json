@@ -1,0 +1,320 @@
+{
+  "format": "gimbal-route",
+  "version": 1,
+  "savedAt": 1789198610685,
+  "route": {
+    "x": 0.705,
+    "y": -0.263,
+    "heading": -0.177,
+    "distance": 0.918,
+    "elapsed": 86632,
+    "originTime": 1789198456211,
+    "session": "3863495934-1",
+    "gaps": 1,
+    "restarts": 1,
+    "decimations": 0,
+    "points": [
+      {
+        "x": 0,
+        "y": 0,
+        "heading": 0,
+        "time": 0,
+        "distance": 0,
+        "gap": true
+      },
+      {
+        "x": 0,
+        "y": 0,
+        "heading": 0,
+        "time": 45283,
+        "distance": 0,
+        "gap": true
+      },
+      {
+        "x": -0.032,
+        "y": 0.04,
+        "heading": -0.179,
+        "time": 74640,
+        "distance": 0.052,
+        "gap": false
+      },
+      {
+        "x": -0.02,
+        "y": -0.066,
+        "heading": -0.355,
+        "time": 74953,
+        "distance": 0.165,
+        "gap": false
+      },
+      {
+        "x": -0.02,
+        "y": -0.066,
+        "heading": -0.355,
+        "time": 75554,
+        "distance": 0.165,
+        "gap": true
+      },
+      {
+        "x": -0.005,
+        "y": -0.072,
+        "heading": -0.357,
+        "time": 75841,
+        "distance": 0.182,
+        "gap": false
+      },
+      {
+        "x": 0.014,
+        "y": -0.079,
+        "heading": -0.343,
+        "time": 76033,
+        "distance": 0.202,
+        "gap": false
+      },
+      {
+        "x": 0.041,
+        "y": -0.088,
+        "heading": -0.34,
+        "time": 76252,
+        "distance": 0.23,
+        "gap": false
+      },
+      {
+        "x": 0.066,
+        "y": -0.097,
+        "heading": -0.333,
+        "time": 76441,
+        "distance": 0.257,
+        "gap": false
+      },
+      {
+        "x": 0.083,
+        "y": -0.103,
+        "heading": -0.327,
+        "time": 76553,
+        "distance": 0.275,
+        "gap": false
+      },
+      {
+        "x": 0.115,
+        "y": -0.114,
+        "heading": -0.321,
+        "time": 76753,
+        "distance": 0.309,
+        "gap": false
+      },
+      {
+        "x": 0.13,
+        "y": -0.119,
+        "heading": -0.317,
+        "time": 76853,
+        "distance": 0.325,
+        "gap": false
+      },
+      {
+        "x": 0.146,
+        "y": -0.125,
+        "heading": -0.316,
+        "time": 76953,
+        "distance": 0.342,
+        "gap": false
+      },
+      {
+        "x": 0.177,
+        "y": -0.135,
+        "heading": -0.309,
+        "time": 77153,
+        "distance": 0.374,
+        "gap": false
+      },
+      {
+        "x": 0.207,
+        "y": -0.143,
+        "heading": -0.304,
+        "time": 77353,
+        "distance": 0.406,
+        "gap": false
+      },
+      {
+        "x": 0.223,
+        "y": -0.148,
+        "heading": -0.298,
+        "time": 77453,
+        "distance": 0.423,
+        "gap": false
+      },
+      {
+        "x": 0.238,
+        "y": -0.153,
+        "heading": -0.293,
+        "time": 77554,
+        "distance": 0.438,
+        "gap": false
+      },
+      {
+        "x": 0.268,
+        "y": -0.161,
+        "heading": -0.284,
+        "time": 77754,
+        "distance": 0.469,
+        "gap": false
+      },
+      {
+        "x": 0.299,
+        "y": -0.171,
+        "heading": -0.2760000000000001,
+        "time": 77954,
+        "distance": 0.501,
+        "gap": false
+      },
+      {
+        "x": 0.314,
+        "y": -0.174,
+        "heading": -0.271,
+        "time": 78054,
+        "distance": 0.518,
+        "gap": false
+      },
+      {
+        "x": 0.33,
+        "y": -0.179,
+        "heading": -0.265,
+        "time": 78154,
+        "distance": 0.534,
+        "gap": false
+      },
+      {
+        "x": 0.361,
+        "y": -0.188,
+        "heading": -0.257,
+        "time": 78354,
+        "distance": 0.566,
+        "gap": false
+      },
+      {
+        "x": 0.39,
+        "y": -0.195,
+        "heading": -0.253,
+        "time": 78554,
+        "distance": 0.596,
+        "gap": false
+      },
+      {
+        "x": 0.42,
+        "y": -0.203,
+        "heading": -0.246,
+        "time": 78752,
+        "distance": 0.627,
+        "gap": false
+      },
+      {
+        "x": 0.435,
+        "y": -0.206,
+        "heading": -0.23999999999999996,
+        "time": 78843,
+        "distance": 0.642,
+        "gap": false
+      },
+      {
+        "x": 0.452,
+        "y": -0.21,
+        "heading": -0.239,
+        "time": 78954,
+        "distance": 0.66,
+        "gap": false
+      },
+      {
+        "x": 0.486,
+        "y": -0.218,
+        "heading": -0.226,
+        "time": 79154,
+        "distance": 0.695,
+        "gap": false
+      },
+      {
+        "x": 0.52,
+        "y": -0.226,
+        "heading": -0.216,
+        "time": 79352,
+        "distance": 0.73,
+        "gap": false
+      },
+      {
+        "x": 0.535,
+        "y": -0.229,
+        "heading": -0.217,
+        "time": 79432,
+        "distance": 0.745,
+        "gap": false
+      },
+      {
+        "x": 0.557,
+        "y": -0.234,
+        "heading": -0.212,
+        "time": 79552,
+        "distance": 0.767,
+        "gap": false
+      },
+      {
+        "x": 0.572,
+        "y": -0.237,
+        "heading": -0.212,
+        "time": 79632,
+        "distance": 0.783,
+        "gap": false
+      },
+      {
+        "x": 0.593,
+        "y": -0.241,
+        "heading": -0.20400000000000001,
+        "time": 79752,
+        "distance": 0.804,
+        "gap": false
+      },
+      {
+        "x": 0.608,
+        "y": -0.245,
+        "heading": -0.20300000000000004,
+        "time": 79835,
+        "distance": 0.819,
+        "gap": false
+      },
+      {
+        "x": 0.629,
+        "y": -0.248,
+        "heading": -0.195,
+        "time": 79952,
+        "distance": 0.841,
+        "gap": false
+      },
+      {
+        "x": 0.664,
+        "y": -0.256,
+        "heading": -0.188,
+        "time": 80152,
+        "distance": 0.877,
+        "gap": false
+      },
+      {
+        "x": 0.696,
+        "y": -0.262,
+        "heading": -0.182,
+        "time": 80352,
+        "distance": 0.909,
+        "gap": false
+      }
+    ],
+    "config": {
+      "diameter": 97,
+      "cpr": 374,
+      "track": 202,
+      "wheelbase": 210,
+      "confirmed": true,
+      "signs": [
+        1,
+        -1,
+        1,
+        -1
+      ]
+    }
+  }
+}

@@ -1,0 +1,791 @@
+{
+  "format": "gimbal-route",
+  "version": 2,
+  "savedAt": 1789992063232,
+  "route": {
+    "x": 0.826,
+    "y": 0.154,
+    "heading": -0.124,
+    "distance": 0.907,
+    "elapsed": 78408,
+    "originTime": 1789991984406,
+    "session": "2469014698-1",
+    "gaps": 29,
+    "restarts": 0,
+    "decimations": 0,
+    "points": [
+      {
+        "x": 0,
+        "y": 0,
+        "heading": 0,
+        "time": 0,
+        "distance": 0,
+        "gap": true
+      },
+      {
+        "x": 0,
+        "y": 0.001,
+        "heading": 0.005,
+        "time": 28521,
+        "distance": 0.001,
+        "gap": true
+      },
+      {
+        "x": -0.001,
+        "y": 0,
+        "heading": -0.001,
+        "time": 34802,
+        "distance": 0.004,
+        "gap": true
+      },
+      {
+        "x": -0.001,
+        "y": 0,
+        "heading": -0.001,
+        "time": 34922,
+        "distance": 0.004,
+        "gap": true
+      },
+      {
+        "x": -0.01,
+        "y": 0.033,
+        "heading": 0.019,
+        "time": 35002,
+        "distance": 0.038,
+        "gap": false
+      },
+      {
+        "x": -0.01,
+        "y": 0.033,
+        "heading": 0.019,
+        "time": 35122,
+        "distance": 0.038,
+        "gap": true
+      },
+      {
+        "x": 0.025,
+        "y": 0.033,
+        "heading": 0.026,
+        "time": 35202,
+        "distance": 0.074,
+        "gap": false
+      },
+      {
+        "x": 0.054,
+        "y": 0.034,
+        "heading": 0.031,
+        "time": 35322,
+        "distance": 0.103,
+        "gap": false
+      },
+      {
+        "x": 0.054,
+        "y": 0.034,
+        "heading": 0.031,
+        "time": 35402,
+        "distance": 0.103,
+        "gap": true
+      },
+      {
+        "x": 0.054,
+        "y": 0.034,
+        "heading": 0.031,
+        "time": 35522,
+        "distance": 0.103,
+        "gap": true
+      },
+      {
+        "x": 0.057,
+        "y": 0.034,
+        "heading": -0.035,
+        "time": 35602,
+        "distance": 0.105,
+        "gap": false
+      },
+      {
+        "x": 0.057,
+        "y": 0.034,
+        "heading": -0.035,
+        "time": 35724,
+        "distance": 0.105,
+        "gap": true
+      },
+      {
+        "x": 0.057,
+        "y": 0.034,
+        "heading": -0.035,
+        "time": 35806,
+        "distance": 0.105,
+        "gap": true
+      },
+      {
+        "x": 0.057,
+        "y": 0.034,
+        "heading": -0.035,
+        "time": 35923,
+        "distance": 0.105,
+        "gap": true
+      },
+      {
+        "x": 0.062,
+        "y": 0.033,
+        "heading": -0.046,
+        "time": 36124,
+        "distance": 0.11,
+        "gap": true
+      },
+      {
+        "x": 0.062,
+        "y": 0.033,
+        "heading": -0.046,
+        "time": 36204,
+        "distance": 0.11,
+        "gap": true
+      },
+      {
+        "x": 0.062,
+        "y": 0.033,
+        "heading": -0.046,
+        "time": 36322,
+        "distance": 0.11,
+        "gap": true
+      },
+      {
+        "x": 0.097,
+        "y": 0.032,
+        "heading": -0.044,
+        "time": 36405,
+        "distance": 0.145,
+        "gap": false
+      },
+      {
+        "x": 0.154,
+        "y": 0.028,
+        "heading": -0.038,
+        "time": 36522,
+        "distance": 0.202,
+        "gap": false
+      },
+      {
+        "x": 0.195,
+        "y": 0.026,
+        "heading": -0.034,
+        "time": 36602,
+        "distance": 0.243,
+        "gap": false
+      },
+      {
+        "x": 0.255,
+        "y": 0.025,
+        "heading": -0.004,
+        "time": 36722,
+        "distance": 0.303,
+        "gap": false
+      },
+      {
+        "x": 0.29,
+        "y": 0.026,
+        "heading": 0.049,
+        "time": 36802,
+        "distance": 0.338,
+        "gap": false
+      },
+      {
+        "x": 0.337,
+        "y": 0.026,
+        "heading": 0.173,
+        "time": 36922,
+        "distance": 0.385,
+        "gap": false
+      },
+      {
+        "x": 0.35,
+        "y": 0.027,
+        "heading": 0.231,
+        "time": 37003,
+        "distance": 0.398,
+        "gap": false
+      },
+      {
+        "x": 0.353,
+        "y": 0.028,
+        "heading": 0.24199999999999997,
+        "time": 37202,
+        "distance": 0.401,
+        "gap": true
+      },
+      {
+        "x": 0.361,
+        "y": 0.03,
+        "heading": 0.244,
+        "time": 37402,
+        "distance": 0.41,
+        "gap": true
+      },
+      {
+        "x": 0.361,
+        "y": 0.03,
+        "heading": 0.244,
+        "time": 37522,
+        "distance": 0.41,
+        "gap": true
+      },
+      {
+        "x": 0.361,
+        "y": 0.03,
+        "heading": 0.244,
+        "time": 37602,
+        "distance": 0.41,
+        "gap": true
+      },
+      {
+        "x": 0.413,
+        "y": 0.042,
+        "heading": 0.25,
+        "time": 37722,
+        "distance": 0.464,
+        "gap": false
+      },
+      {
+        "x": 0.452,
+        "y": 0.052,
+        "heading": 0.255,
+        "time": 37802,
+        "distance": 0.504,
+        "gap": false
+      },
+      {
+        "x": 0.514,
+        "y": 0.068,
+        "heading": 0.262,
+        "time": 37922,
+        "distance": 0.567,
+        "gap": false
+      },
+      {
+        "x": 0.555,
+        "y": 0.079,
+        "heading": 0.267,
+        "time": 38002,
+        "distance": 0.61,
+        "gap": false
+      },
+      {
+        "x": 0.583,
+        "y": 0.088,
+        "heading": 0.273,
+        "time": 38122,
+        "distance": 0.639,
+        "gap": false
+      },
+      {
+        "x": 0.583,
+        "y": 0.088,
+        "heading": 0.273,
+        "time": 38202,
+        "distance": 0.639,
+        "gap": true
+      },
+      {
+        "x": 0.583,
+        "y": 0.088,
+        "heading": 0.273,
+        "time": 38322,
+        "distance": 0.639,
+        "gap": true
+      },
+      {
+        "x": 0.581,
+        "y": 0.085,
+        "heading": 0.293,
+        "time": 63004,
+        "distance": 0.643,
+        "gap": true
+      },
+      {
+        "x": 0.581,
+        "y": 0.085,
+        "heading": 0.293,
+        "time": 63124,
+        "distance": 0.643,
+        "gap": true
+      },
+      {
+        "x": 0.581,
+        "y": 0.085,
+        "heading": 0.293,
+        "time": 63204,
+        "distance": 0.643,
+        "gap": true
+      },
+      {
+        "x": 0.581,
+        "y": 0.085,
+        "heading": 0.293,
+        "time": 63324,
+        "distance": 0.643,
+        "gap": true
+      },
+      {
+        "x": 0.581,
+        "y": 0.085,
+        "heading": 0.293,
+        "time": 63408,
+        "distance": 0.643,
+        "gap": true
+      },
+      {
+        "x": 0.63,
+        "y": 0.101,
+        "heading": 0.306,
+        "time": 63524,
+        "distance": 0.695,
+        "gap": false
+      },
+      {
+        "x": 0.669,
+        "y": 0.113,
+        "heading": 0.309,
+        "time": 63604,
+        "distance": 0.735,
+        "gap": false
+      },
+      {
+        "x": 0.726,
+        "y": 0.13,
+        "heading": 0.292,
+        "time": 63724,
+        "distance": 0.795,
+        "gap": false
+      },
+      {
+        "x": 0.759,
+        "y": 0.141,
+        "heading": 0.254,
+        "time": 63804,
+        "distance": 0.829,
+        "gap": false
+      },
+      {
+        "x": 0.759,
+        "y": 0.141,
+        "heading": 0.254,
+        "time": 63924,
+        "distance": 0.829,
+        "gap": true
+      },
+      {
+        "x": 0.782,
+        "y": 0.148,
+        "heading": 0.146,
+        "time": 64007,
+        "distance": 0.854,
+        "gap": false
+      },
+      {
+        "x": 0.809,
+        "y": 0.153,
+        "heading": 0.004,
+        "time": 64124,
+        "distance": 0.881,
+        "gap": false
+      },
+      {
+        "x": 0.829,
+        "y": 0.154,
+        "heading": -0.092,
+        "time": 64204,
+        "distance": 0.901,
+        "gap": false
+      },
+      {
+        "x": 0.829,
+        "y": 0.154,
+        "heading": -0.092,
+        "time": 64324,
+        "distance": 0.901,
+        "gap": true
+      },
+      {
+        "x": 0.829,
+        "y": 0.154,
+        "heading": -0.092,
+        "time": 64404,
+        "distance": 0.901,
+        "gap": true
+      },
+      {
+        "x": 0.829,
+        "y": 0.154,
+        "heading": -0.092,
+        "time": 64524,
+        "distance": 0.901,
+        "gap": true
+      },
+      {
+        "x": 0.826,
+        "y": 0.154,
+        "heading": -0.124,
+        "time": 66204,
+        "distance": 0.907,
+        "gap": true
+      },
+      {
+        "x": 0.826,
+        "y": 0.154,
+        "heading": -0.124,
+        "time": 66324,
+        "distance": 0.907,
+        "gap": true
+      }
+    ],
+    "scans": [
+      {
+        "id": 1,
+        "capturedAt": 1789992041001,
+        "pose": {
+          "x": 0.581,
+          "y": 0.085,
+          "heading": 0.293,
+          "time": 56125,
+          "distance": 0.643
+        },
+        "scan": {
+          "kind": "3d",
+          "points": [
+            {
+              "distance": 55.5,
+              "yaw": 4.2,
+              "pitch": 0
+            },
+            {
+              "distance": 33.2,
+              "yaw": 13.8,
+              "pitch": 14.7
+            },
+            {
+              "distance": 33.4,
+              "yaw": 18.3,
+              "pitch": 45.6
+            },
+            {
+              "distance": 35.3,
+              "yaw": 30.1,
+              "pitch": -2.2
+            },
+            {
+              "distance": 33.7,
+              "yaw": 28.9,
+              "pitch": -4.9
+            },
+            {
+              "distance": 33.5,
+              "yaw": 35.4,
+              "pitch": -1.7
+            },
+            {
+              "distance": 33.4,
+              "yaw": 42.4,
+              "pitch": -28.7
+            },
+            {
+              "distance": 33.2,
+              "yaw": 22.4,
+              "pitch": -38.4
+            },
+            {
+              "distance": 32.9,
+              "yaw": -9.3,
+              "pitch": -55.3
+            },
+            {
+              "distance": 36.4,
+              "yaw": -21.8,
+              "pitch": -39.7
+            },
+            {
+              "distance": 31.1,
+              "yaw": -20.4,
+              "pitch": -13.7
+            },
+            {
+              "distance": 30.5,
+              "yaw": -15.3,
+              "pitch": 0.9
+            },
+            {
+              "distance": 31.3,
+              "yaw": -0.4,
+              "pitch": -6.5
+            },
+            {
+              "distance": 32.1,
+              "yaw": 19.3,
+              "pitch": -6.8
+            },
+            {
+              "distance": 32.4,
+              "yaw": 59.3,
+              "pitch": -6.7
+            },
+            {
+              "distance": 32.7,
+              "yaw": 42.8,
+              "pitch": -6
+            },
+            {
+              "distance": 32.4,
+              "yaw": 22.3,
+              "pitch": -7.4
+            },
+            {
+              "distance": 32.7,
+              "yaw": 16.8,
+              "pitch": -5.5
+            },
+            {
+              "distance": 32.4,
+              "yaw": 14.4,
+              "pitch": -4.3
+            },
+            {
+              "distance": 32.4,
+              "yaw": 12.9,
+              "pitch": -3.7
+            },
+            {
+              "distance": 32.1,
+              "yaw": 9.8,
+              "pitch": -2.2
+            },
+            {
+              "distance": 33.4,
+              "yaw": 7.6,
+              "pitch": -1.2
+            },
+            {
+              "distance": 32.7,
+              "yaw": 5.6,
+              "pitch": -0.9
+            },
+            {
+              "distance": 33.2,
+              "yaw": 5,
+              "pitch": 2
+            },
+            {
+              "distance": 33.55,
+              "yaw": 3.4,
+              "pitch": 4.6
+            },
+            {
+              "distance": 33.7,
+              "yaw": 4.5,
+              "pitch": 1.2
+            },
+            {
+              "distance": 33.5,
+              "yaw": 1.6,
+              "pitch": 0.2
+            },
+            {
+              "distance": 44.25,
+              "yaw": 1.9,
+              "pitch": -4.7
+            },
+            {
+              "distance": 32.7,
+              "yaw": 2.4,
+              "pitch": -12.7
+            },
+            {
+              "distance": 33.2,
+              "yaw": 3.9,
+              "pitch": -1.1
+            },
+            {
+              "distance": 32.9,
+              "yaw": 3.3,
+              "pitch": -11
+            },
+            {
+              "distance": 32.4,
+              "yaw": 1.9,
+              "pitch": -27.8
+            },
+            {
+              "distance": 33.2,
+              "yaw": 3.6,
+              "pitch": -4
+            },
+            {
+              "distance": 33.4,
+              "yaw": -1.1,
+              "pitch": -8.1
+            },
+            {
+              "distance": 32.7,
+              "yaw": -1.7,
+              "pitch": -5.1
+            },
+            {
+              "distance": 33.2,
+              "yaw": 0.7,
+              "pitch": -0.1
+            },
+            {
+              "distance": 55.4,
+              "yaw": 6,
+              "pitch": -3.3
+            },
+            {
+              "distance": 55.6,
+              "yaw": -5.2,
+              "pitch": -2.9
+            },
+            {
+              "distance": 57.2,
+              "yaw": -13.2,
+              "pitch": -5.2
+            },
+            {
+              "distance": 57.4,
+              "yaw": -27.6,
+              "pitch": 12.2
+            },
+            {
+              "distance": 71.8,
+              "yaw": -21.6,
+              "pitch": 31.6
+            },
+            {
+              "distance": 87.6,
+              "yaw": 16.3,
+              "pitch": -20.1
+            },
+            {
+              "distance": 86.8,
+              "yaw": 35.3,
+              "pitch": -47.1
+            },
+            {
+              "distance": 72,
+              "yaw": 28.1,
+              "pitch": -44.4
+            },
+            {
+              "distance": 83.9,
+              "yaw": 11.7,
+              "pitch": -46.8
+            },
+            {
+              "distance": 78.5,
+              "yaw": 5.7,
+              "pitch": -16.8
+            },
+            {
+              "distance": 79,
+              "yaw": 2.1,
+              "pitch": 57.4
+            },
+            {
+              "distance": 77.7,
+              "yaw": 1.3,
+              "pitch": 64.8
+            },
+            {
+              "distance": 78.7,
+              "yaw": -2,
+              "pitch": 57.3
+            },
+            {
+              "distance": 87.3,
+              "yaw": 0.6,
+              "pitch": 11.6
+            },
+            {
+              "distance": 81.7,
+              "yaw": -1.1,
+              "pitch": 25
+            },
+            {
+              "distance": 87.7,
+              "yaw": -7.1,
+              "pitch": 63
+            },
+            {
+              "distance": 100.5,
+              "yaw": -4.5,
+              "pitch": 78
+            },
+            {
+              "distance": 61.5,
+              "yaw": 0.7,
+              "pitch": 87.1
+            },
+            {
+              "distance": 46.5,
+              "yaw": 1.2,
+              "pitch": 90.8
+            },
+            {
+              "distance": 46.5,
+              "yaw": 0.9,
+              "pitch": 84.7
+            },
+            {
+              "distance": 46.5,
+              "yaw": 5.6,
+              "pitch": 101.6
+            },
+            {
+              "distance": 46.9,
+              "yaw": 5.8,
+              "pitch": 105.6
+            },
+            {
+              "distance": 46.5,
+              "yaw": 0.7,
+              "pitch": 74
+            },
+            {
+              "distance": 45.8,
+              "yaw": -3.1,
+              "pitch": 34.5
+            },
+            {
+              "distance": 106.7,
+              "yaw": 2,
+              "pitch": 44.6
+            }
+          ],
+          "view": {
+            "camera": [
+              709.4460846497009,
+              113.45151951330052,
+              -219.60496430851805
+            ],
+            "target": [
+              0,
+              65,
+              80
+            ]
+          }
+        }
+      }
+    ],
+    "config": {
+      "diameter": 97,
+      "cpr": 374,
+      "track": 202,
+      "wheelbase": 210,
+      "confirmed": true,
+      "signs": [
+        1,
+        -1,
+        1,
+        -1
+      ]
+    }
+  }
+}

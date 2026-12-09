@@ -1,4 +1,6 @@
 # 项目协作约定
+新接手先看 [2026-12-09 交接清单](docs/2026-12-09-handoff.md)，尤其是正式源码、实车诊断及现有验证结果。
+
 
 接手先读 [项目与开发对话交接](docs/AI_HANDOFF.md) 和 [README](README.md)，用 `.local/config.json` 核对原工程。
 
